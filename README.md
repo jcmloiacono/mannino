@@ -4,7 +4,7 @@
 
 ## English
 
-A historical website for Antonio Mannino presenting a catalogue of packaging and related products. The repository contains an exported version of the site created with Adobe Muse.
+A website for Antonio Mannino presenting a catalogue of packaging and related products. I designed and developed the site with Adobe Muse, and it was published for the client. This repository contains an exported historical version.
 
 ### Website contents
 
@@ -23,7 +23,7 @@ This repository is a historical snapshot, not a verified representation of the c
 
 ## Italiano
 
-Un sito storico per Antonio Mannino che presenta un catalogo di prodotti per l'imballaggio e articoli correlati. Il repository contiene una versione esportata del sito realizzato con Adobe Muse.
+Un sito per Antonio Mannino che presenta un catalogo di prodotti per l'imballaggio e articoli correlati. Ho progettato e sviluppato il sito con Adobe Muse ed è stato pubblicato per il cliente. Questo repository contiene una versione storica esportata.
 
 ### Contenuti del sito
 
